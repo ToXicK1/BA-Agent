@@ -1,0 +1,11 @@
+doc_type: requirements_report
+name: Requirements Report
+description: The current requirements and their quality
+sections:
+  - {key: summary, title: "Summary", kind: narrative, guidance: "State of the requirements: volume, quality, gaps and what needs a decision."}
+  - {key: status, title: "Status", kind: data, data: status_counts}
+  - {key: all, title: "Requirements", kind: data, data: requirements_all}
+  - {key: rules, title: "Business rules", kind: data, data: business_rules}
+  - {key: findings, title: "Findings", kind: data, data: findings}
+  - {key: gaps, title: "Traceability gaps", kind: data, data: traceability_gaps}
+  - {key: questions, title: "Open questions", kind: data, data: open_questions}

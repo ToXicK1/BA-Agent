@@ -1,0 +1,21 @@
+doc_type: brd
+name: Business Requirements Document
+description: Why the project exists and what the business needs
+sections:
+  - {key: executive_summary, title: "Executive summary", kind: narrative, guidance: "Half a page: the problem, the goal, the proposed direction and the state of the requirements."}
+  - {key: background, title: "Background and business problem", kind: narrative, guidance: "The current situation and its effect, as recorded."}
+  - {key: objectives, title: "Business objectives and success measures", kind: data, data: objectives}
+  - {key: scope, title: "Scope", kind: narrative, guidance: "In scope and out of scope as two bullet lists. Out of scope only where recorded; otherwise say it is not yet agreed."}
+  - {key: stakeholders, title: "Stakeholders", kind: data, data: stakeholders}
+  - {key: business, title: "Business requirements", kind: data, data: requirements_business}
+  - {key: functional, title: "High-level functional requirements", kind: data, data: requirements_functional}
+  - {key: quality, title: "Non-functional requirements", kind: data, data: requirements_quality}
+  - {key: security, title: "Security and compliance requirements", kind: data, data: requirements_security}
+  - {key: rules, title: "Business rules", kind: data, data: business_rules}
+  - {key: processes, title: "Business processes", kind: data, data: processes}
+  - {key: constraints, title: "Constraints", kind: data, data: constraints}
+  - {key: assumptions, title: "Assumptions", kind: data, data: assumptions}
+  - {key: risks, title: "Risks", kind: narrative, guidance: "Business risks that follow from the assumptions, constraints and open questions. Refer to their codes."}
+  - {key: decisions, title: "Decisions", kind: data, data: decisions}
+  - {key: questions, title: "Open questions", kind: data, data: open_questions}
+  - {key: approvals, title: "Approval history", kind: data, data: approvals}

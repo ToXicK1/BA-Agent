@@ -1,0 +1,12 @@
+doc_type: uat_plan
+name: UAT Plan
+description: How the client will accept the product
+sections:
+  - {key: approach, title: "Objective and approach", kind: narrative, guidance: "What UAT must prove and how it will be run."}
+  - {key: scope, title: "Scope", kind: narrative, guidance: "Requirements and processes covered, and what is not."}
+  - {key: roles, title: "Roles and responsibilities", kind: narrative, guidance: "Who tests, supports and accepts. Use recorded stakeholders; mark gaps."}
+  - {key: entry_exit, title: "Entry and exit criteria", kind: narrative, guidance: "Objective, checkable criteria."}
+  - {key: scenarios, title: "UAT scenarios", kind: data, data: uat_scenarios}
+  - {key: defects, title: "Defect handling", kind: narrative, guidance: "Severity levels, triage and retest."}
+  - {key: schedule, title: "Schedule", kind: narrative, guidance: "Recorded dates only; otherwise list what must be agreed."}
+  - {key: trace, title: "Coverage", kind: data, data: traceability}

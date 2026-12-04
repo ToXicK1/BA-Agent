@@ -1,0 +1,8 @@
+doc_type: meeting_agenda
+name: Meeting Agenda
+description: A focused agenda built from open questions
+sections:
+  - {key: purpose, title: "Purpose and expected outcome", kind: narrative, guidance: "One or two sentences."}
+  - {key: topics, title: "Agenda", kind: narrative, guidance: "A table: time, topic, lead, outcome needed. Total length as requested, or 60 minutes."}
+  - {key: questions, title: "Questions to resolve", kind: narrative, guidance: "Open questions grouped by who can answer, most important first, with codes."}
+  - {key: preparation, title: "Preparation", kind: narrative, guidance: "What attendees should read or bring."}

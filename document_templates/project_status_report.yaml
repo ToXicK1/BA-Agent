@@ -1,0 +1,12 @@
+doc_type: project_status_report
+name: Project Status Report
+description: BA status for stakeholders
+sections:
+  - {key: summary, title: "Summary", kind: narrative, guidance: "Overall position in five sentences, with the one decision most needed."}
+  - {key: status, title: "Progress", kind: data, data: status_counts}
+  - {key: baselines, title: "Baselines", kind: data, data: baselines}
+  - {key: highlights, title: "Progress and highlights", kind: narrative, guidance: "What changed recently, from the records."}
+  - {key: risks, title: "Risks and issues", kind: narrative, guidance: "From findings, high-priority questions and assumptions, with codes."}
+  - {key: changes, title: "Change requests", kind: data, data: change_requests}
+  - {key: questions, title: "Open questions", kind: data, data: open_questions}
+  - {key: next, title: "Next steps", kind: narrative, guidance: "The next actions with owners where known."}

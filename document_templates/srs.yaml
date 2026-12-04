@@ -1,0 +1,17 @@
+doc_type: srs
+name: Software Requirements Specification
+description: Complete system specification for design, build and test
+sections:
+  - {key: introduction, title: "Introduction", kind: narrative, guidance: "Purpose, scope, definitions and references."}
+  - {key: description, title: "Overall description", kind: narrative, guidance: "Product perspective, user classes, operating environment, dependencies. Only recorded facts."}
+  - {key: functional, title: "Functional requirements", kind: data, data: requirements_functional}
+  - {key: quality, title: "Non-functional requirements", kind: data, data: requirements_quality}
+  - {key: security, title: "Security and compliance requirements", kind: data, data: requirements_security}
+  - {key: rules, title: "Business rules", kind: data, data: business_rules}
+  - {key: interfaces, title: "External interfaces", kind: narrative, guidance: "User, system and data interfaces found in the records. State what is still undefined."}
+  - {key: data, title: "Data requirements", kind: narrative, guidance: "Entities, retention, quality and migration needs found in the records."}
+  - {key: constraints, title: "Design and implementation constraints", kind: data, data: constraints}
+  - {key: assumptions, title: "Assumptions and dependencies", kind: data, data: assumptions}
+  - {key: trace, title: "Traceability matrix", kind: data, data: traceability}
+  - {key: gaps, title: "Known gaps", kind: data, data: traceability_gaps}
+  - {key: questions, title: "Open questions", kind: data, data: open_questions}

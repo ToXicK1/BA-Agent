@@ -1,0 +1,10 @@
+doc_type: uat_report
+name: UAT Status Report
+description: UAT progress and what blocks acceptance
+sections:
+  - {key: summary, title: "Summary", kind: narrative, guidance: "Where UAT stands and what blocks acceptance. Never state that the client accepts unless an approval is recorded."}
+  - {key: status, title: "Results", kind: data, data: uat_status}
+  - {key: scenarios, title: "Scenarios", kind: data, data: uat_scenarios}
+  - {key: defects, title: "Defects", kind: data, data: defects}
+  - {key: next, title: "Next steps", kind: narrative, guidance: "Actions with owners."}
+  - {key: approvals, title: "Acceptance record", kind: data, data: approvals}

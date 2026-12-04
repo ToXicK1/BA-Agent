@@ -1,0 +1,14 @@
+doc_type: frd
+name: Functional Requirements Document
+description: What the system must do
+sections:
+  - {key: introduction, title: "Introduction", kind: narrative, guidance: "Purpose, audience and relation to the business requirements."}
+  - {key: overview, title: "Solution overview", kind: narrative, guidance: "The functional areas, grouped by requirement category, each with the codes it covers."}
+  - {key: functional, title: "Functional requirements", kind: data, data: requirements_functional}
+  - {key: rules, title: "Business rules", kind: data, data: business_rules}
+  - {key: behaviour, title: "Detailed behaviour", kind: narrative, guidance: "For each functional area: main flow, alternatives and errors that the records support. Refer to codes."}
+  - {key: stories, title: "User stories", kind: data, data: user_stories}
+  - {key: processes, title: "Processes", kind: data, data: processes}
+  - {key: constraints, title: "Constraints", kind: data, data: constraints}
+  - {key: trace, title: "Traceability", kind: data, data: traceability}
+  - {key: questions, title: "Open questions", kind: data, data: open_questions}

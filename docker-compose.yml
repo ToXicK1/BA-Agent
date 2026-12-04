@@ -1,0 +1,55 @@
+# Own names, ports and volumes: nothing is shared with other projects on this machine.
+name: ba-intelligence
+
+x-app: &app
+  image: ba-intelligence:latest
+  build: { context: ., dockerfile: infrastructure/Dockerfile }
+  restart: unless-stopped
+  environment: &env
+    BIP_DATABASE_URL: postgresql+psycopg://bip:${POSTGRES_PASSWORD:?run scripts/setup first}@db:5432/bip
+    BIP_ENCRYPTION_KEY: ${BIP_ENCRYPTION_KEY:?run scripts/setup first}
+    BIP_EMBEDDED_WORKER: "false"
+    BIP_COOKIE_SECURE: ${BIP_COOKIE_SECURE:-false}
+    BIP_ALLOWED_ORIGINS: ${BIP_ALLOWED_ORIGINS:-http://localhost:8400}
+  volumes: [data:/data]
+  extra_hosts: ["host.docker.internal:host-gateway"] # reach a model server on this computer
+  security_opt: ["no-new-privileges:true"]
+  cap_drop: [ALL]
+  read_only: true
+  tmpfs: [/tmp]
+  mem_limit: 1g
+  depends_on:
+    db: { condition: service_healthy }
+
+services:
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: bip
+      POSTGRES_DB: bip
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?run scripts/setup first}
+    volumes: [db:/var/lib/postgresql/data]
+    healthcheck:
+      test: [CMD-SHELL, pg_isready -U bip]
+      interval: 5s
+      retries: 20
+
+  api:
+    <<: *app
+    ports: ["127.0.0.1:${BIP_PORT:-8400}:8400"] # put a TLS proxy in front before exposing it
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request as u; u.urlopen('http://127.0.0.1:8400/api/v1/health')"]
+      interval: 15s
+      start_period: 40s
+      retries: 5
+
+  worker:
+    <<: *app
+    command: [python, -m, app.workers.worker]
+    depends_on:
+      api: { condition: service_healthy } # the API has migrated the schema by then
+
+volumes:
+  db:
+  data:

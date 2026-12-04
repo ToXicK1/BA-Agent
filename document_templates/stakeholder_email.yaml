@@ -1,0 +1,6 @@
+doc_type: stakeholder_email
+name: Stakeholder Email
+description: A draft email for the BA to review and send
+sections:
+  - {key: email, title: "Email draft", kind: narrative, guidance: "Start with 'Subject:' on its own line, then the message. Under 200 words unless asked otherwise. One clear request with a date only if one is recorded."}
+  - {key: notes, title: "Notes for the BA", kind: narrative, guidance: "What to check before sending. This section is not part of the email."}

@@ -1,0 +1,9 @@
+doc_type: meeting_summary
+name: Meeting Summary
+description: What was discussed, decided and assigned
+sections:
+  - {key: overview, title: "Meeting overview", kind: narrative, guidance: "Date, purpose, attendees and the result in three sentences."}
+  - {key: discussion, title: "Discussion", kind: narrative, guidance: "One short paragraph per topic, with who raised it."}
+  - {key: decisions, title: "Decisions", kind: narrative, guidance: "Only decisions the source shows were agreed, with who agreed. Otherwise write that none were made."}
+  - {key: actions, title: "Action items", kind: narrative, guidance: "A table: action, owner, due date. Write 'not set' where missing."}
+  - {key: followup, title: "Open points and next steps", kind: narrative, guidance: "Unresolved points with question codes."}

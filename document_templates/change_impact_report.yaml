@@ -1,0 +1,9 @@
+doc_type: change_impact_report
+name: Change Impact Report
+description: The effect of change requests, for a scope decision
+sections:
+  - {key: summary, title: "Summary", kind: narrative, guidance: "What is requested, by whom and why, and the main effect."}
+  - {key: impact, title: "Impact analysis", kind: data, data: change_impact}
+  - {key: testing, title: "Testing implications", kind: narrative, guidance: "What must be tested again or newly, from the recorded analysis."}
+  - {key: options, title: "Options and recommendation", kind: narrative, guidance: "Options with consequences. Advice only; state who must decide."}
+  - {key: approvals, title: "Decisions recorded", kind: data, data: approvals}
